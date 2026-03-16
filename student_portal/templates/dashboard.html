@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Dashboard</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<header>
+<h1>Student Dashboard</h1>
+<h3>{{student.name}}</h3>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h3>Attendance</h3>
+<p>{{student.attendance}}</p>
+</div>
+
+<div class="card">
+<h3>Math</h3>
+<p>{{student.subjects.Math}}</p>
+</div>
+
+<div class="card">
+<h3>AI</h3>
+<p>{{student.subjects.AI}}</p>
+</div>
+
+<div class="card">
+<h3>Operating System</h3>
+<p>{{student.subjects.OS}}</p>
+</div>
+
+</div>
+
+</body>
+</html>
